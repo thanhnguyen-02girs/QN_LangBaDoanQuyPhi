@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 7.1.15/21089
 // Filename: QuangNam.ggsk
-// Generated 2026-11-26T15:42:45
+// Generated 2026-12-10T09:51:09
 
 function pano2vrSkin(player,base) {
 	player.addVariable('vis_skin', 2, false, { ignoreInState: 1  });

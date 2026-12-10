@@ -1,5 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tour apprev="21089" appversion="7.1.15" hassounds="0" start="node3">
+<tour apprev="21089" appversion="7.1.15" hassounds="0" start="node12">
+  <panorama id="node12">
+    <input height="960" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="960">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="354.952">
+      <start fov="113.848" pan="-107.074" projection="4" tilt="3.75788"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="113.85" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="16.50" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:49 PM" description="" heading="354.952" info="" latitude="15.82504568" longitude="108.19125536" nodeid="node12" source="" tags="Menu" title="Lang_Ba_Doan_Quy_Phi"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="160.081" id="Point01" pan="-69.19" skinid="ht_node_UAV" target="24.6/-42.6/100.0" tilt="26.75" title="Lang_Ba_Doan_Quy_Phi" url="{node4}"/>
+      <hotspot description="" distance="95.2059" id="Point02" pan="224.09" skinid="ht_node_forward" target="-17.2/-3.3/100.0" tilt="-23.6" title="Lang_Ba_Doan_Quy_Phi" url="{node11}"/>
+      <hotspot description="" distance="281.03" id="Point03" pan="239.96" skinid="ht_node_UAV" target="91.7/-19.6/87.8" tilt="26.03" title="Lang_Ba_Doan_Quy_Phi" url="{node3}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input height="960" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="960">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-77.8138">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="10.60" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:47 PM" description="" heading="-77.8138" info="" latitude="15.82423232" longitude="108.19153336" nodeid="node11" source="" tags="Edit-PS" title="Lang_Ba_Doan_Quy_Phi"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="95.2059" id="Point01" pan="-71.3128" skinid="ht_node_forward" target="65.9/-10.4/120.9" tilt="-21.53" title="Lang_Ba_Doan_Quy_Phi" url="{node12}"/>
+      <hotspot description="" distance="37.2389" id="Point02" pan="33.3924" skinid="ht_node_UAV" target="-123.6/-53.5/100.0" tilt="27.49" title="Lang_Ba_Doan_Quy_Phi" url="{node2}"/>
+      <hotspot description="" distance="37.8407" id="Point03" pan="-30.08" skinid="ht_node_UAV" target="-12.3/-73.9/120.3" tilt="35.76" title="Lang_Ba_Doan_Quy_Phi" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
   <panorama id="node3">
     <input height="3600" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3600">
       <level height="3600" predecode="0" preload="0" width="3600"/>
@@ -14,12 +66,13 @@
       <min fovpixel="1" pan="0" tilt="-90"/>
       <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="78.41" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:45 PM" description="" heading="0" info="" latitude="15.824179" longitude="108.193723" nodeid="node3" source="" tags="Lang_DoanQuyPhi" title="Lang_Doan_Quy_Phi"/>
+    <userdata altitude="78.41" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:45 PM" description="" heading="0" info="" latitude="15.824179" longitude="108.193723" nodeid="node3" source="" tags="Lang_DoanQuyPhi" title="Lang_Ba_Doan_Quy_Phi"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" distance="270.132" id="Point01" pan="122.851" skinid="ht_node_UAV" target="-147.0/-46.9/100.0" tilt="6.23" title="Lang_Doan_Quy_Phi" url="{node2}"/>
-      <hotspot description="" distance="164" id="Point02" pan="40.4707" skinid="ht_node_UAV" target="15.2/-39.7/100.0" tilt="0" title="Lang_Doan_Quy_Phi" url="{node4}"/>
+      <hotspot description="" distance="268.985" id="Point01" pan="122.851" skinid="ht_node_UAV" target="-147.0/-46.9/100.0" tilt="6.23" title="Lang_Ba_Doan_Quy_Phi" url="{node2}"/>
+      <hotspot description="" distance="164" id="Point02" pan="40.4707" skinid="ht_node_UAV" target="15.2/-39.7/100.0" tilt="0" title="Lang_Ba_Doan_Quy_Phi" url="{node4}"/>
+      <hotspot description="" distance="281.03" id="Point03" pan="100.17" skinid="ht_node_3D" target="-108.7/-14.6/120.9" tilt="-9.7" title="Lang_Ba_Doan_Quy_Phi" url="{node12}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -35,18 +88,22 @@
       <level height="450" predecode="1" preload="1" width="450"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view fovmode="2" pannorth="0">
+    <view fovmode="2" pannorth="183.437">
       <start fov="100" pan="0" projection="4" tilt="0"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="1" pan="0" tilt="-90"/>
       <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="44.98" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:22 PM" description="" heading="0" info="" latitude="15.824518" longitude="108.191366" nodeid="node1" source="" tags="Lang_DoanQuyPhi" title="Lang_Doan_Quy_Phi"/>
+    <userdata altitude="44.98" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:22 PM" description="" heading="183.437" info="" latitude="15.82453375" longitude="108.19136918" nodeid="node1" source="" tags="Menu" title="Lang_Ba_Doan_Quy_Phi"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" distance="48.8621" id="Point01" pan="158.553" skinid="ht_node_UAV" target="-156.3/-29.5/100.0" tilt="0" title="Lang_Doan_Quy_Phi" url="{node2}"/>
-      <hotspot description="" distance="169.738" id="Point02" pan="-59.1399" skinid="ht_node_UAV" target="26.5/-44.5/100.0" tilt="0" title="Lang_Doan_Quy_Phi" url="{node4}"/>
+      <hotspot description="" distance="50.2161" id="Point01" pan="343.579" skinid="ht_node_UAV" target="-142.0/-42.3/100.0" tilt="0" title="Lang_Ba_Doan_Quy_Phi" url="{node2}"/>
+      <hotspot description="" distance="168.553" id="Point02" pan="123.845" skinid="ht_node_UAV" target="26.5/-44.5/100.0" tilt="0" title="Lang_Ba_Doan_Quy_Phi" url="{node4}"/>
+      <hotspot description="" distance="37.8407" id="Point03" pan="25.03" skinid="ht_node_3D" target="-19.5/-2.1/100.0" tilt="-42.64" title="Lang_Ba_Doan_Quy_Phi" url="{node11}"/>
+      <hotspot description="" distance="15.1743" id="Point04" pan="259.93" skinid="ht_node_3D" target="-5.4/-1.4/114.8" tilt="-63.87" title="Lang_Ba_Doan_Quy_Phi" url="{node10}"/>
+      <hotspot description="" distance="20.1309" id="Point05" pan="281.924" skinid="ht_node_3D" target="$fwd" tilt="-59.97" title="Lang_Ba_Doan_Quy_Phi" url="{node15}"/>
+      <hotspot description="" distance="23.3268" id="Point06" pan="309.702" skinid="ht_node_3D" target="$fwd" tilt="-53.02" title="Lang_Ba_Doan_Quy_Phi" url="{node13}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -62,18 +119,21 @@
       <level height="450" predecode="1" preload="1" width="450"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view fovmode="2" pannorth="0">
+    <view fovmode="2" pannorth="-71.8936">
       <start fov="100" pan="0" projection="4" tilt="0"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="1" pan="0" tilt="-90"/>
       <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="67.98" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:44 PM" description="" heading="0" info="" latitude="15.824109" longitude="108.191199" nodeid="node2" source="" tags="Lang_DoanQuyPhi" title="Lang_Doan_Quy_Phi"/>
+    <userdata altitude="67.98" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:44 PM" description="" heading="-71.8936" info="" latitude="15.82410900" longitude="108.19120973" nodeid="node2" source="" tags="Lang_DoanQuyPhi" title="Lang_Ba_Doan_Quy_Phi"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" distance="270.132" id="Point01" pan="-88.3485" skinid="ht_node_UAV" target="-75.9/-20.6/94.6" tilt="0" title="Lang_Doan_Quy_Phi" url="{node3}"/>
-      <hotspot description="" distance="48.8621" id="Point02" pan="-21.4468" skinid="ht_node_UAV" target="-39.1/-70.5/100.0" tilt="0" title="Lang_Doan_Quy_Phi" url="{node1}"/>
+      <hotspot description="" distance="268.985" id="Point01" pan="-160.235" skinid="ht_node_UAV" target="-75.9/-20.6/94.6" tilt="0" title="Lang_Ba_Doan_Quy_Phi" url="{node3}"/>
+      <hotspot description="" distance="50.2161" id="Point02" pan="-128.882" skinid="ht_node_UAV" target="-39.1/-70.5/100.0" tilt="-0.6" title="Lang_Ba_Doan_Quy_Phi" url="{node1}"/>
+      <hotspot description="" distance="37.2389" id="Point03" pan="-183.59" skinid="ht_node_3D" target="-17.0/-4.5/100.0" tilt="-46.41" title="Lang_Ba_Doan_Quy_Phi" url="{node11}"/>
+      <hotspot description="" distance="24.3091" id="Point04" pan="-96.68" skinid="ht_node_3D" target="82.6/-4.2/100.0" tilt="-72.57" title="Lang_Ba_Doan_Quy_Phi" url="{node8}"/>
+      <hotspot description="" distance="33.3478" id="Point05" pan="-146.861" skinid="ht_node_3D" target="-52.0/-5.5/100.0" tilt="-54.13" title="Lang_Ba_Doan_Quy_Phi" url="{node14}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
@@ -89,18 +149,170 @@
       <level height="450" predecode="1" preload="1" width="450"/>
       <preview color="0x808080" strip="1"/>
     </input>
-    <view fovmode="2" pannorth="0">
+    <view fovmode="2" pannorth="-124.065">
       <start fov="100" pan="0" projection="4" tilt="0"/>
       <flyin fov="170" pan="0" projection="9" tilt="-90"/>
       <min fovpixel="1" pan="0" tilt="-90"/>
       <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata altitude="87.04" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:46 PM" description="" heading="0" info="" latitude="15.825301" longitude="108.192728" nodeid="node4" source="" tags="Lang_DoanQuyPhi" title="Lang_Doan_Quy_Phi"/>
+    <userdata altitude="87.04" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:46 PM" description="" heading="-124.065" info="" latitude="15.825301" longitude="108.192728" nodeid="node4" source="" tags="Lang_DoanQuyPhi" title="Lang_Ba_Doan_Quy_Phi"/>
     <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
       <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
       <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
-      <hotspot description="" distance="169.738" id="Point01" pan="120.86" skinid="ht_node_UAV" target="87.2/-34.0/100.0" tilt="0" title="Lang_Doan_Quy_Phi" url="{node1}"/>
-      <hotspot description="" distance="164" id="Point02" pan="-139.529" skinid="ht_node_UAV" target="100.4/-17.5/94.6" tilt="0" title="Lang_Doan_Quy_Phi" url="{node3}"/>
+      <hotspot description="" distance="168.553" id="Point01" pan="-2.67706" skinid="ht_node_UAV" target="-41.5/-68.0/100.0" tilt="-2.32" title="Lang_Ba_Doan_Quy_Phi" url="{node1}"/>
+      <hotspot description="" distance="164" id="Point02" pan="-263.594" skinid="ht_node_UAV" target="100.4/-17.5/94.6" tilt="0" title="Lang_Ba_Doan_Quy_Phi" url="{node3}"/>
+      <hotspot description="" distance="160.081" id="Point03" pan="348.47" skinid="ht_node_3D" target="-110.3/-6.1/100.0" tilt="-25.27" title="Lang_Ba_Doan_Quy_Phi" url="{node12}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input height="960" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="960">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="82.2317">
+      <start fov="113.848" pan="23.5287" projection="4" tilt="-5.62852"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="11.40" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:45 PM" description="" heading="82.2317" info="" latitude="15.82432148" longitude="108.19115627" nodeid="node8" source="" tags="Edit-PS" title="Lang_Ba_Doan_Quy_Phi"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="15.8125" id="Point01" pan="89.82" skinid="ht_node_forward" target="82.9/-11.7/100.0" tilt="-13.08" title="Lang_Ba_Doan_Quy_Phi" url="{node9}"/>
+      <hotspot description="" distance="24.3091" id="Point02" pan="-99.21" skinid="ht_node_UAV" target="-122.6/-47.7/100.0" tilt="33.73" title="Lang_Ba_Doan_Quy_Phi" url="{node2}"/>
+      <hotspot description="" distance="27.9225" id="Point03" pan="-2.68" skinid="ht_node_forward" target="-55.8/-4.3/100.0" tilt="-15.62" title="Lang_Ba_Doan_Quy_Phi" url="{node14}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input height="960" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="960">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="75.6227">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="11.40" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:46 PM" description="" heading="75.6227" info="" latitude="15.82446150" longitude="108.19113046" nodeid="node9" source="" tags="Edit-PS" title="Lang_Ba_Doan_Quy_Phi"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="15.7326" id="Point01" pan="85.36" skinid="ht_node_forward" target="79.3/-7.5/100.0" tilt="-18.91" title="Lang_Ba_Doan_Quy_Phi" url="{node10}"/>
+      <hotspot description="" distance="15.8125" id="Point02" pan="-97.65" skinid="ht_node_forward" target="55.0/-5.3/100.0" tilt="-19.1" title="Lang_Ba_Doan_Quy_Phi" url="{node8}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input height="960" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="960">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="167.728">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="11.30" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:46 PM" description="" heading="167.728" info="" latitude="15.82456472" longitude="108.19123104" nodeid="node10" source="" tags="Edit-PS" title="Lang_Ba_Doan_Quy_Phi"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="15.1743" id="Point01" pan="64.1" skinid="ht_node_UAV" target="-9.7/-76.6/100.0" tilt="42.03" title="Lang_Ba_Doan_Quy_Phi" url="{node1}"/>
+      <hotspot description="" distance="15.7326" id="Point02" pan="278.9" skinid="ht_node_forward" target="175.1/-11.5/114.8" tilt="-16.58" title="Lang_Ba_Doan_Quy_Phi" url="{node9}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node13">
+    <input height="960" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="960">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-56.1605">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="11.70" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:44 PM" description="" heading="-56.1605" info="" latitude="15.82439326" longitude="108.19120725" nodeid="node13" source="" tags="Duong" title="Lang_Ba_Doan_Quy_Phi"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="10.1437" id="Point01" pan="-73.34" skinid="ht_node_forward" target="-82.6/-12.8/100.0" tilt="-19.71" title="Lang_Ba_Doan_Quy_Phi" url="{node15}"/>
+      <hotspot description="" distance="23.3268" id="Point02" pan="-119.45" skinid="ht_node_UAV" target="-29.1/-74.2/100.0" tilt="18.22" title="Lang_Ba_Doan_Quy_Phi" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node14">
+    <input height="960" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="960">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-46.2841">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="11.20" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:45 PM" description="" heading="-46.2841" info="" latitude="15.824333" longitude="108.191417" nodeid="node14" source="" tags="Menu" title="Lang_Ba_Doan_Quy_Phi"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="27.9225" id="Point01" pan="44.41" skinid="ht_node_forward" target="97.4/-5.4/100.0" tilt="-15.45" title="Lang_Ba_Doan_Quy_Phi" url="{node8}"/>
+      <hotspot description="" distance="33.3478" id="Point02" pan="94.46" skinid="ht_node_UAV" target="-138.1/-55.8/100.0" tilt="38.13" title="Lang_Ba_Doan_Quy_Phi" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node15">
+    <input height="960" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="960">
+      <level height="960" predecode="0" preload="0" width="960"/>
+      <level height="480" predecode="1" preload="1" width="480"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="100" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="140" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="10.60" author="" comment="" copyright="" customnodeid="" datetime="5/7/2025 4:44 PM" description="" heading="0" info="" latitude="15.82448271" longitude="108.19118864" nodeid="node15" source="" tags="Duong" title="Lang_Ba_Doan_Quy_Phi"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="20.1309" id="Point01" pan="-63.06" skinid="ht_node_UAV" target="-31.5/-76.1/100.0" tilt="18.88" title="Lang_Ba_Doan_Quy_Phi" url="{node1}"/>
+      <hotspot description="" distance="10.1437" id="Point02" pan="-162.17" skinid="ht_node_forward" target="-132.2/-13.8/100.0" tilt="-20.31" title="Lang_Ba_Doan_Quy_Phi" url="{node13}"/>
     </hotspots>
     <media/>
     <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
